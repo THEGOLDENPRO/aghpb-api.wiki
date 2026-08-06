@@ -7,6 +7,8 @@
 </div>
 
 ### Rate Limiting
+This is only for the official instance, community instances can set their own rate limiting.
+
 | Duration | Requests |
 |----------|----------|
 | Daily | Unlimited |
